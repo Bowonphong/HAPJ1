@@ -1,0 +1,26 @@
+name: "Minimal React UI"
+description: "A minimal React UI deployed as a Home Assistant Add-on."
+version: "1.0.0"
+slug: "minimal_react_ui"
+init: false
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+startup: application
+boot: auto
+map:
+  - config:rw
+options:
+  port: 8080
+  log_level: info
+schema:
+  port: int
+  log_level: list(debug|info|warn|error)
+ingress: true
+ingress_port: 8099
+ingress_stream: true
+panel_icon: mdi:react
+panel_title: "Minimal UI"
